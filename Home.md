@@ -1,1 +1,1 @@
-Hi
+Welcome to my tech journal for SEC-250!
