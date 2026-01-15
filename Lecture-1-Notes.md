@@ -5,11 +5,9 @@
 The method of defending computer systems, networks, and data from illegal access, harm, or utilization.
 
 ### There is a balance between cost and security
-* * Cheap items usually have poor security
-* * Items with good security are more expensive
-
+* Cheap items usually have poor security
+* Items with good security are more expensive
 - "Security costs money, but does not generate profit"
-
 - You have to choose between the cost of damage control or the cost to secure your things
 
 Humans are the weakest link when it comes to security!
