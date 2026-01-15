@@ -27,6 +27,4 @@ Every layer has to be secure
 ### Information
 Anything that is communicated in any form.
 
-- To talk to business about it, you must put it in numbers
-
-The secret word is cybersecurity.
+- To talk to business about security/risk, you must put it in numbers
