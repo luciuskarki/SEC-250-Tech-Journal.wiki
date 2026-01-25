@@ -25,8 +25,13 @@ The proper way to go about security is to consider everything without missing an
 
 ## Definitions
 **Authentication**: The process that companies use to confirm that only the right people, services, and apps with the right permissions can get organizational resources.
+
 **Authorization**: The right or a permission that is granted to a system entity to access a system resource.
+
 **IDS**: Intrusion detection system is a network security tool that monitors network traffic and devices for known malicious activity, suspicious activity, or security policy violations.
+
 **IPS**: An intrusion prevention system identifies malicious traffic and blocks it from entering the organization's network.
+
 **Hardening of Servers**: The server hardening process reduces your business' attack surface and helps you guard against ransomware, malware, and other cyberthreats.
+
 **Access Control**: a data security process that enables organizations to manage who is authorized to access corporate data and resources.
