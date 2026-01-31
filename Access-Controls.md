@@ -5,13 +5,13 @@
 
 ## How is data accessed within an organization?
 ### Data Owner
-* Owns the data.
+>Owns the data.
 ### Data Administrator 
-* Maintains the storage of data and who has access to data.
+>Maintains the storage of data and who has access to data.
 ### Data Architect
-* Design the methods in which the data is stored and accessed.
+>Design the methods in which the data is stored and accessed.
 ### Vendor(s)
-* Sellers of data.
+>Sellers of data.
 
 ## How can you protect data integrity?
 * Checksums or hashes are the results of a hashing algorithm being used
