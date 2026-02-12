@@ -15,3 +15,4 @@ Stored xss
 
 Stored XSS via HTML Attribute
 <img width="646" height="377" alt="{24FB31A6-C967-4C95-9B07-882FB0E16012}" src="https://github.com/user-attachments/assets/65f60d0e-bc3f-4133-9fec-1f1ac94fa690" />
+
