@@ -16,3 +16,32 @@ Stored xss
 Stored XSS via HTML Attribute
 <img width="646" height="377" alt="{24FB31A6-C967-4C95-9B07-882FB0E16012}" src="https://github.com/user-attachments/assets/65f60d0e-bc3f-4133-9fec-1f1ac94fa690" />
 
+Stored XXS via AJAX
+<img width="548" height="298" alt="{B276DE4F-3C25-4D17-AA08-928B4D4C0ACB}" src="https://github.com/user-attachments/assets/abc3d73f-c309-405e-8ca3-b69865a6f16f" />
+I had to look at the answer for this one, I had no idea what I needed to do. I never would have guessed span needed to be used. The HTML wasn't being sanitized and that is what would help fix this problem. Also eliminating the dependency on the eval function by using the JSON parser is necessary to improve security.
+
+Reflected XXS via AJAX
+<img width="634" height="238" alt="{F865A7B0-07E5-4AB9-BE7B-34EC02F2D173}" src="https://github.com/user-attachments/assets/fdefc864-4f06-47a7-a3dc-7be471ef538d" />
+<img width="552" height="216" alt="{67024F34-8A61-4EE1-AC9B-3960BCE7CA57}" src="https://github.com/user-attachments/assets/69bb1d8c-267e-4757-96f5-3e9bf47d4a7d" />
+
+Elevation of Privilege
+<img width="476" height="92" alt="{3FFC6EF1-17F2-4AAA-A596-31F11D52F60B}" src="https://github.com/user-attachments/assets/5e76f929-91a3-4b0d-a264-2bf328d8cb17" />
+<img width="514" height="79" alt="{97002E42-463B-4D86-8962-60822FE927D6}" src="https://github.com/user-attachments/assets/2b6ce69d-f9d1-442e-9c14-06aec646c3eb" />
+For this you have to trick Gruyere into thinking that we updated our account, like the hint says. To do this, we had to update the isadmin cookie to be true, so we used the saveprofile action that was in the edit profile code. This gives us the clearance to have the admin cookie, then we have to log out to refresh the real cookie. There is no validation of requests to see if they should be restricted or not, which is why we are able to do this action.
+
+Cookie manipulation
+<img width="522" height="339" alt="{655A05E5-D686-4D6D-9618-2388AE5AD745}" src="https://github.com/user-attachments/assets/79c59252-8883-4afb-8734-a73ca1863ca5" />
+<img width="540" height="82" alt="{2399139D-B251-49F8-9A0E-26DCA3ABAB53}" src="https://github.com/user-attachments/assets/800a0a9e-a5f7-4465-a56a-c88d75b709e2" />
+You have to put all the cookie information in as the username, it'll pick it up and give you admin perms.
+
+additional challege
+<img width="599" height="224" alt="{48D8E1D4-0FF8-4D09-AA8A-D248FA1B5827}" src="https://github.com/user-attachments/assets/ab8121b4-1d6b-4f1c-98b7-613a1baa31fe" />
+<img width="554" height="160" alt="{7AB3ADEA-98D4-4513-BBA5-FD95D436FCE5}" src="https://github.com/user-attachments/assets/f5433a78-e3e8-44bb-b494-cb2a8caa691d" />
+All you gotta do is type it out in the browser. The website is what limits you not the actual account creation code. This is the only one I did not need a hint for!!!
+
+Cross site request forgery challenge
+<img width="849" height="406" alt="{A992E78D-E07B-4B45-82D7-BB89763BD4EA}" src="https://github.com/user-attachments/assets/346dd07a-f37d-4416-9c85-e5a4302ff127" />
+<img width="868" height="188" alt="{4DDF0139-3541-46F7-892C-0B4A7642B082}" src="https://github.com/user-attachments/assets/a3ffca79-90c6-477c-b634-ae7d508254b9" />
+<img width="865" height="284" alt="{FB92EF40-0712-4246-A543-D8DAACD82362}" src="https://github.com/user-attachments/assets/d2c5c7de-ee0a-4588-9512-57323d6e00c2" />
+
+Cross site script inclusion (XSSI)
