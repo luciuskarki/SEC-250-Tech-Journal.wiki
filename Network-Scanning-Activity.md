@@ -71,6 +71,7 @@ It seems to use everything?
 **If you were a defender reviewing this capture without knowing a scan had occurred, what would alert you that a scan was happening? List at least two indicators.**
 
 The amount of packets coming from one source.
+The amount of ICMP packets.
 
 **Export a screenshot of the packet capture timeline. What does the traffic volume tell you about how "loud" an NMap scan is?**
 <img width="274" height="49" alt="{F4CD0F43-EDDC-49EB-A083-79EF51DBAAF3}" src="https://github.com/user-attachments/assets/78660e61-6d04-4402-b3e9-76862590955f" />
